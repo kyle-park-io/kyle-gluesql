@@ -208,3 +208,7 @@ GROUP BY HOUR(s.login_time);
 📖 **더 자세한 정보**: [GlueSQL 공식 문서](https://gluesql.org)  
 🔧 **개발 가이드**: `example/README.md` 참조  
 📊 **SQL 예제**: `example/sql_examples/README.md` 참조
+
+## 라이선스
+
+[MIT](LICENSE)
